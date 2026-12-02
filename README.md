@@ -4,6 +4,9 @@ A full-stack event booking platform where users can discover events, book ticket
 
 
 ---
+## 🚀 Live Project
+
+🔗 [Click Here to Visit Eventora](https://eventora-omega-six.vercel.app/)
 
 ## ✨ Features
 
